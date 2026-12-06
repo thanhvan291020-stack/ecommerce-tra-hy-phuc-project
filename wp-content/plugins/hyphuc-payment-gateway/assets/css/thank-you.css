@@ -1,0 +1,2581 @@
+/*
+ * ==========================================================
+ * HYPHUC VNPAY - PREMIUM THANK YOU PAGE
+ * Trà Hỷ Phúc
+ * ==========================================================
+ */
+
+
+/* ==========================================================
+   1. DESIGN TOKENS
+   ========================================================== */
+
+.woocommerce-order-received {
+    --hyphuc-brown-950: #2a1711;
+    --hyphuc-brown-900: #382018;
+    --hyphuc-brown-800: #4b2b20;
+    --hyphuc-brown-700: #654033;
+
+    --hyphuc-gold: #b9965b;
+    --hyphuc-gold-light: #d8bf91;
+
+    --hyphuc-ivory: #fbf8f2;
+    --hyphuc-cream: #f6efe4;
+    --hyphuc-card: #fffdf9;
+
+    --hyphuc-text: #342823;
+    --hyphuc-muted: #80736c;
+
+    --hyphuc-success: #52735b;
+    --hyphuc-success-bg: #edf4ed;
+
+    --hyphuc-border: rgba(67, 43, 33, 0.10);
+
+    --hyphuc-shadow:
+        0 22px 60px rgba(55, 34, 25, 0.08);
+
+    --hyphuc-shadow-soft:
+        0 10px 32px rgba(55, 34, 25, 0.06);
+}
+
+
+/* ==========================================================
+   2. PREMIUM SUCCESS HERO
+   ========================================================== */
+
+.hyphuc-vnpay-success {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    max-width: 1040px;
+    margin: 18px auto 46px;
+    padding: 58px 56px 46px;
+
+    background:
+        radial-gradient(
+            circle at 10% 0%,
+            rgba(216, 191, 145, 0.18),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            rgba(82, 115, 91, 0.08),
+            transparent 28%
+        ),
+        linear-gradient(
+            145deg,
+            #fffefa 0%,
+            #fbf6ed 100%
+        );
+
+    border: 1px solid var(--hyphuc-border);
+    border-radius: 28px;
+
+    box-shadow: var(--hyphuc-shadow);
+
+    text-align: center;
+}
+
+
+/* Gold accent */
+
+.hyphuc-vnpay-success::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    top: 0;
+    left: 50%;
+
+    width: 130px;
+    height: 3px;
+
+    transform: translateX(-50%);
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--hyphuc-gold),
+        transparent
+    );
+}
+
+
+/* Decorative glow */
+
+.hyphuc-vnpay-success::after {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    width: 260px;
+    height: 260px;
+
+    top: -150px;
+    right: -110px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(185, 150, 91, 0.09);
+
+    filter: blur(2px);
+}
+
+
+/* ==========================================================
+   3. SUCCESS ICON
+   ========================================================== */
+
+.hyphuc-vnpay-success__icon {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 82px;
+    height: 82px;
+
+    margin: 0 auto 22px;
+
+    border-radius: 50%;
+
+    color: var(--hyphuc-success);
+    background: var(--hyphuc-success-bg);
+
+    border:
+        1px solid rgba(82, 115, 91, 0.16);
+
+    box-shadow:
+        0 10px 28px rgba(82, 115, 91, 0.13);
+}
+
+
+.hyphuc-vnpay-success__icon::before {
+    content: "";
+
+    position: absolute;
+
+    inset: -7px;
+
+    border:
+        1px solid rgba(82, 115, 91, 0.10);
+
+    border-radius: 50%;
+}
+
+
+.hyphuc-vnpay-success__icon span {
+    font-size: 39px;
+    font-weight: 400;
+    line-height: 1;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================================
+   4. BRAND + TITLE
+   ========================================================== */
+
+.hyphuc-vnpay-success__eyebrow {
+    margin-bottom: 10px;
+
+    color: var(--hyphuc-gold);
+
+    font-size: 11px;
+    line-height: 1.4;
+
+    font-weight: 700;
+
+    letter-spacing: 0.22em;
+
+    text-transform: uppercase;
+}
+
+
+.hyphuc-vnpay-success__title {
+    margin: 0 0 14px !important;
+
+    color: var(--hyphuc-brown-950);
+
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.12;
+
+    font-weight: 700;
+
+    letter-spacing: -0.025em;
+}
+
+
+.hyphuc-vnpay-success__message {
+    max-width: 650px;
+
+    margin:
+        0 auto 20px !important;
+
+    color: var(--hyphuc-muted);
+
+    font-size: 16px;
+    line-height: 1.75;
+
+    font-weight: 400;
+}
+
+
+.hyphuc-vnpay-success__message strong {
+    color: var(--hyphuc-brown-800);
+    font-weight: 650;
+}
+
+
+/* ==========================================================
+   5. PAYMENT STATUS
+   ========================================================== */
+
+.hyphuc-vnpay-success__status {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 34px;
+
+    padding: 8px 14px;
+
+    color: var(--hyphuc-success);
+
+    background:
+        rgba(237, 244, 237, 0.85);
+
+    border:
+        1px solid rgba(82, 115, 91, 0.12);
+
+    border-radius: 999px;
+
+    font-size: 13px;
+    line-height: 1;
+
+    font-weight: 700;
+}
+
+
+.hyphuc-vnpay-success__status-dot {
+    width: 7px;
+    height: 7px;
+
+    background: var(--hyphuc-success);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 4px rgba(82, 115, 91, 0.09);
+}
+
+
+/* ==========================================================
+   6. ORDER SUMMARY
+   ========================================================== */
+
+.hyphuc-vnpay-success__summary {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    max-width: 790px;
+
+    margin:
+        0 auto 32px;
+
+    padding: 7px;
+
+    background:
+        rgba(255, 255, 255, 0.58);
+
+    border:
+        1px solid rgba(67, 43, 33, 0.08);
+
+    border-radius: 18px;
+}
+
+
+.hyphuc-vnpay-success__item {
+    position: relative;
+
+    min-width: 0;
+
+    padding: 19px 18px;
+}
+
+
+.hyphuc-vnpay-success__item:not(:last-child)::after {
+    content: "";
+
+    position: absolute;
+
+    top: 22%;
+    right: 0;
+
+    width: 1px;
+    height: 56%;
+
+    background:
+        rgba(67, 43, 33, 0.10);
+}
+
+
+.hyphuc-vnpay-success__label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: var(--hyphuc-muted);
+
+    font-size: 10px;
+    line-height: 1.4;
+
+    font-weight: 700;
+
+    letter-spacing: 0.11em;
+
+    text-transform: uppercase;
+}
+
+
+.hyphuc-vnpay-success__value {
+    display: block;
+
+    overflow-wrap: anywhere;
+
+    color: var(--hyphuc-brown-950);
+
+    font-size: 18px;
+    line-height: 1.35;
+
+    font-weight: 700;
+}
+
+
+.hyphuc-vnpay-success__value .woocommerce-Price-amount {
+    color: var(--hyphuc-brown-950);
+}
+
+
+/* ==========================================================
+   7. ACTION BUTTONS
+   ========================================================== */
+
+.hyphuc-vnpay-success__actions {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+    margin-top: 2px;
+}
+
+
+.hyphuc-vnpay-success__button {
+    display: inline-flex !important;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 178px;
+    min-height: 48px;
+
+    padding: 12px 23px;
+
+    border-radius: 12px;
+
+    font-size: 13px;
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    letter-spacing: 0.015em;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 180ms ease,
+        box-shadow 180ms ease,
+        background-color 180ms ease,
+        border-color 180ms ease;
+}
+
+
+.hyphuc-vnpay-success__button--primary {
+    color: #ffffff !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--hyphuc-brown-900),
+            var(--hyphuc-brown-800)
+        );
+
+    border:
+        1px solid var(--hyphuc-brown-900);
+
+    box-shadow:
+        0 9px 22px rgba(56, 32, 24, 0.16);
+}
+
+
+.hyphuc-vnpay-success__button--primary:hover {
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 13px 28px rgba(56, 32, 24, 0.22);
+}
+
+
+.hyphuc-vnpay-success__button--secondary {
+    color: var(--hyphuc-brown-900) !important;
+
+    background:
+        rgba(255, 255, 255, 0.68);
+
+    border:
+        1px solid rgba(56, 32, 24, 0.15);
+}
+
+
+.hyphuc-vnpay-success__button--secondary:hover {
+    color: var(--hyphuc-brown-900) !important;
+
+    background: #ffffff;
+
+    border-color:
+        rgba(56, 32, 24, 0.25);
+
+    transform: translateY(-2px);
+}
+
+
+.hyphuc-vnpay-success__support {
+    margin:
+        24px 0 0 !important;
+
+    color: var(--hyphuc-muted);
+
+    font-size: 12px;
+    line-height: 1.6;
+
+    opacity: 0.82;
+}
+
+
+/* ==========================================================
+   8. WOOCOMMERCE ORDER RECEIVED
+   Làm phần mặc định của Flatsome mềm và hiện đại hơn
+   ========================================================== */
+
+.woocommerce-order-received
+.woocommerce {
+    color: var(--hyphuc-text);
+}
+
+
+/* Khoảng cách tổng thể */
+
+.woocommerce-order-received
+.woocommerce-order {
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ==========================================================
+   9. ORDER DETAILS
+   ========================================================== */
+
+.woocommerce-order-received
+.woocommerce-order-details {
+    margin-top: 38px;
+
+    padding: 30px;
+
+    background: var(--hyphuc-card);
+
+    border:
+        1px solid var(--hyphuc-border);
+
+    border-radius: 20px;
+
+    box-shadow:
+        var(--hyphuc-shadow-soft);
+}
+
+
+.woocommerce-order-received
+.woocommerce-order-details__title {
+    margin:
+        0 0 24px !important;
+
+    color: var(--hyphuc-brown-950);
+
+    font-size: 22px;
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    letter-spacing: -0.015em;
+}
+
+
+/* Table */
+
+.woocommerce-order-received
+.woocommerce-table--order-details {
+    margin-bottom: 0;
+
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details th {
+    color: var(--hyphuc-muted);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details td,
+.woocommerce-order-received
+.woocommerce-table--order-details th {
+    padding:
+        15px 12px;
+
+    border-color:
+        rgba(67, 43, 33, 0.08);
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.product-name a {
+    color: var(--hyphuc-brown-900);
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.product-name a:hover {
+    color: var(--hyphuc-gold);
+}
+
+
+/* Product metadata */
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.wc-item-meta {
+    margin-top: 8px;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.wc-item-meta li {
+    color: var(--hyphuc-muted);
+
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+
+/* Totals */
+
+.woocommerce-order-received
+.woocommerce-table--order-details tfoot th {
+    color: var(--hyphuc-muted);
+
+    font-size: 13px;
+
+    text-transform: none;
+
+    letter-spacing: 0;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+tfoot tr:last-child th,
+.woocommerce-order-received
+.woocommerce-table--order-details
+tfoot tr:last-child td {
+    padding-top: 19px;
+
+    color: var(--hyphuc-brown-950);
+
+    font-size: 17px;
+
+    font-weight: 700;
+}
+
+
+/* ==========================================================
+   10. CUSTOMER DETAILS / ADDRESS
+   ========================================================== */
+
+.woocommerce-order-received
+.woocommerce-customer-details {
+    margin-top: 28px;
+}
+
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-columns {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-column {
+    width: 100% !important;
+
+    max-width: none !important;
+
+    float: none !important;
+
+    margin: 0 !important;
+
+    padding: 28px;
+
+    background: var(--hyphuc-card);
+
+    border:
+        1px solid var(--hyphuc-border);
+
+    border-radius: 20px;
+
+    box-shadow:
+        var(--hyphuc-shadow-soft);
+}
+
+
+.woocommerce-order-received
+.woocommerce-customer-details h2 {
+    margin:
+        0 0 18px !important;
+
+    color: var(--hyphuc-brown-950);
+
+    font-size: 18px;
+    line-height: 1.35;
+
+    font-weight: 700;
+}
+
+
+.woocommerce-order-received
+.woocommerce-customer-details address {
+    padding: 0;
+
+    color: var(--hyphuc-muted);
+
+    border: 0;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   11. HIDE OLD GENERIC THANK-YOU MESSAGE
+   Chỉ khi premium VNPay hero tồn tại.
+   ========================================================== */
+
+.woocommerce-order-received
+.hyphuc-vnpay-success
+~ .woocommerce-notice--success {
+    display: none;
+}
+
+
+/* ==========================================================
+   12. SMALL INTERACTION
+   ========================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .hyphuc-vnpay-success {
+        animation:
+            hyphuc-vnpay-enter
+            520ms
+            cubic-bezier(0.22, 1, 0.36, 1)
+            both;
+    }
+
+    .hyphuc-vnpay-success__icon {
+        animation:
+            hyphuc-vnpay-icon
+            620ms
+            120ms
+            cubic-bezier(0.34, 1.56, 0.64, 1)
+            both;
+    }
+}
+
+
+@keyframes hyphuc-vnpay-enter {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes hyphuc-vnpay-icon {
+
+    from {
+        opacity: 0;
+        transform: scale(0.82);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* ==========================================================
+   13. TABLET
+   ========================================================== */
+
+@media (max-width: 849px) {
+
+    .hyphuc-vnpay-success {
+        margin-top: 8px;
+
+        padding:
+            46px 30px 38px;
+
+        border-radius: 24px;
+    }
+
+
+    .hyphuc-vnpay-success__summary {
+        max-width: 700px;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-order-details {
+        padding: 25px;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-customer-details
+    .woocommerce-column {
+        padding: 24px;
+    }
+}
+
+
+/* ==========================================================
+   14. MOBILE
+   ========================================================== */
+
+@media (max-width: 549px) {
+
+    .hyphuc-vnpay-success {
+        margin:
+            4px 0 30px;
+
+        padding:
+            38px 18px 28px;
+
+        border-radius: 20px;
+    }
+
+
+    .hyphuc-vnpay-success__icon {
+        width: 68px;
+        height: 68px;
+
+        margin-bottom: 20px;
+    }
+
+
+    .hyphuc-vnpay-success__icon span {
+        font-size: 32px;
+    }
+
+
+    .hyphuc-vnpay-success__eyebrow {
+        font-size: 10px;
+
+        letter-spacing: 0.18em;
+    }
+
+
+    .hyphuc-vnpay-success__title {
+        font-size: 29px;
+    }
+
+
+    .hyphuc-vnpay-success__message {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    .hyphuc-vnpay-success__status {
+        margin-bottom: 25px;
+    }
+
+
+    /*
+     * Mobile summary:
+     * chuyển từ 3 cột thành từng dòng
+     */
+
+    .hyphuc-vnpay-success__summary {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+        padding: 4px 16px;
+
+        text-align: left;
+    }
+
+
+    .hyphuc-vnpay-success__item {
+        display: flex;
+
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 18px;
+
+        padding: 15px 2px;
+    }
+
+
+    .hyphuc-vnpay-success__item:not(:last-child)::after {
+        top: auto;
+        right: 0;
+        bottom: 0;
+        left: 0;
+
+        width: 100%;
+        height: 1px;
+    }
+
+
+    .hyphuc-vnpay-success__label {
+        margin: 0;
+
+        font-size: 9px;
+    }
+
+
+    .hyphuc-vnpay-success__value {
+        text-align: right;
+
+        font-size: 16px;
+    }
+
+
+    /*
+     * Button full width trên điện thoại
+     */
+
+    .hyphuc-vnpay-success__actions {
+        flex-direction: column;
+
+        width: 100%;
+
+        gap: 9px;
+    }
+
+
+    .hyphuc-vnpay-success__button {
+        width: 100%;
+        min-height: 50px;
+    }
+
+
+    .hyphuc-vnpay-success__support {
+        margin-top: 20px !important;
+    }
+
+
+    /*
+     * Order details mobile
+     */
+
+    .woocommerce-order-received
+    .woocommerce-order-details {
+        margin-top: 25px;
+
+        padding: 20px 16px;
+
+        border-radius: 17px;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-order-details__title {
+        font-size: 19px;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-table--order-details td,
+    .woocommerce-order-received
+    .woocommerce-table--order-details th {
+        padding:
+            13px 7px;
+    }
+
+
+    /*
+     * Address chuyển thành 1 cột
+     */
+
+    .woocommerce-order-received
+    .woocommerce-customer-details
+    .woocommerce-columns {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-customer-details
+    .woocommerce-column {
+        padding: 21px 18px;
+
+        border-radius: 17px;
+    }
+}
+
+
+/* ==========================================================
+   15. ACCESSIBILITY
+   ========================================================== */
+
+.hyphuc-vnpay-success__button:focus-visible {
+    outline:
+        3px solid rgba(185, 150, 91, 0.42);
+
+    outline-offset: 3px;
+}
+
+/*
+ * ==========================================================
+ * HYPHUC VNPAY - FLATSOME LAYOUT FIX
+ * Premium Order Received Experience
+ * ==========================================================
+ */
+
+
+/*
+ * ----------------------------------------------------------
+ * 1. ẨN THANK YOU MESSAGE MẶC ĐỊNH CỦA WOOCOMMERCE
+ * ----------------------------------------------------------
+ *
+ * Hero HyPhuc đã đảm nhiệm toàn bộ việc xác nhận
+ * thanh toán nên không cần thông báo mặc định lần thứ hai.
+ */
+
+.woocommerce-order-received
+.woocommerce-order
+> .woocommerce-notice--success,
+
+.woocommerce-order-received
+.woocommerce-order
+> .woocommerce-thankyou-order-received {
+    display: none !important;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 2. ẨN DANH SÁCH ORDER OVERVIEW MẶC ĐỊNH
+ * ----------------------------------------------------------
+ *
+ * Đây chính là khối:
+ * - Mã đơn hàng
+ * - Ngày
+ * - Email
+ * - Tổng cộng
+ * - Phương thức thanh toán
+ *
+ * Các thông tin cần thiết đã có trong Premium Hero.
+ */
+
+.woocommerce-order-received
+.woocommerce-order
+> .woocommerce-order-overview {
+    display: none !important;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 3. PHÁ LAYOUT 2 CỘT CŨ CỦA FLATSOME
+ * ----------------------------------------------------------
+ */
+
+.woocommerce-order-received
+.woocommerce-order {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 1120px !important;
+
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+
+/*
+ * Một số phiên bản Flatsome/WooCommerce sử dụng
+ * pseudo hoặc float cho các block Thank You.
+ */
+
+.woocommerce-order-received
+.woocommerce-order::before,
+.woocommerce-order-received
+.woocommerce-order::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 4. HERO FULL WIDTH
+ * ----------------------------------------------------------
+ */
+
+.woocommerce-order-received
+.hyphuc-vnpay-success {
+    float: none !important;
+
+    width: 100% !important;
+    max-width: 960px !important;
+
+    margin:
+        20px auto 48px !important;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 5. ORDER DETAILS FULL WIDTH
+ * ----------------------------------------------------------
+ */
+
+.woocommerce-order-received
+.woocommerce-order-details {
+    float: none !important;
+
+    clear: both !important;
+
+    width: 100% !important;
+    max-width: 960px !important;
+
+    margin:
+        0 auto 26px !important;
+
+    padding:
+        34px 38px !important;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 6. ORDER DETAILS HEADER
+ * ----------------------------------------------------------
+ */
+
+.woocommerce-order-received
+.woocommerce-order-details__title {
+    position: relative;
+
+    padding-bottom: 17px;
+
+    margin-bottom: 20px !important;
+}
+
+
+.woocommerce-order-received
+.woocommerce-order-details__title::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 42px;
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--hyphuc-gold),
+            var(--hyphuc-gold-light)
+        );
+
+    border-radius: 999px;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 7. PRODUCT TABLE
+ * ----------------------------------------------------------
+ */
+
+.woocommerce-order-received
+.woocommerce-table--order-details {
+    width: 100% !important;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.product-name {
+    width: 70%;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.product-total {
+    width: 30%;
+
+    text-align: right;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.product-total
+.woocommerce-Price-amount {
+    color: var(--hyphuc-brown-950);
+
+    font-weight: 700;
+}
+
+
+/*
+ * Làm metadata sản phẩm gọn hơn.
+ */
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.wc-item-meta {
+    margin:
+        10px 0 0 !important;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.wc-item-meta li {
+    margin-bottom: 3px;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 8. CUSTOMER DETAILS FULL WIDTH
+ * ----------------------------------------------------------
+ */
+
+.woocommerce-order-received
+.woocommerce-customer-details {
+    float: none !important;
+
+    clear: both !important;
+
+    width: 100% !important;
+    max-width: 960px !important;
+
+    margin:
+        0 auto 50px !important;
+}
+
+
+/*
+ * Hai card địa chỉ cân bằng nhau.
+ */
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-columns {
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 20px !important;
+
+    width: 100% !important;
+}
+
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-column {
+    min-width: 0;
+
+    padding:
+        30px 32px !important;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 9. ADDRESS TYPOGRAPHY
+ * ----------------------------------------------------------
+ */
+
+.woocommerce-order-received
+.woocommerce-customer-details
+address {
+    margin: 0 !important;
+
+    color: var(--hyphuc-muted);
+
+    font-style: normal;
+
+    line-height: 1.85;
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 10. DESKTOP SPACING
+ * ----------------------------------------------------------
+ */
+
+@media (min-width: 850px) {
+
+    .woocommerce-order-received
+    .woocommerce-order {
+        padding-bottom: 30px;
+    }
+
+}
+
+
+/*
+ * ----------------------------------------------------------
+ * 11. MOBILE
+ * ----------------------------------------------------------
+ */
+
+@media (max-width: 549px) {
+
+    .woocommerce-order-received
+    .woocommerce-order {
+        width: 100% !important;
+    }
+
+
+    .woocommerce-order-received
+    .hyphuc-vnpay-success {
+        width: 100% !important;
+
+        margin:
+            5px auto 28px !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-order-details {
+        width: 100% !important;
+
+        margin:
+            0 auto 18px !important;
+
+        padding:
+            22px 18px !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-customer-details {
+        width: 100% !important;
+
+        margin-bottom: 30px !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-customer-details
+    .woocommerce-columns {
+        grid-template-columns:
+            1fr !important;
+
+        gap: 14px !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-customer-details
+    .woocommerce-column {
+        padding:
+            23px 20px !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-table--order-details
+    .product-name {
+        width: 64%;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-table--order-details
+    .product-total {
+        width: 36%;
+    }
+
+}
+
+/*
+ * ==========================================================
+ * HYPHUC - REMOVE FLATSOME DEFAULT THANK YOU BOX
+ * ==========================================================
+ */
+
+.woocommerce-order-received
+.is-well.col-inner.entry-content {
+    display: none !important;
+}
+
+/*
+ * ==========================================================
+ * HYPHUC VNPAY - FLATSOME ORDER RECEIVED FINAL LAYOUT
+ * ==========================================================
+ *
+ * Flatsome tạo:
+ *
+ * .woocommerce-order.row
+ *   ├── .large-7.col  -> nội dung đơn hàng
+ *   └── .large-5.col  -> thank-you mặc định
+ *
+ * Với VNPay Premium Page:
+ * - Ẩn hoàn toàn cột phải mặc định.
+ * - Cho cột trái chiếm toàn bộ chiều rộng.
+ * - Căn giữa toàn bộ trải nghiệm.
+ * ==========================================================
+ */
+
+
+/* ----------------------------------------------------------
+   1. CONTAINER CHÍNH
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-order.row {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 1180px !important;
+
+    margin-left: auto !important;
+    margin-right: auto !important;
+
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+/* ----------------------------------------------------------
+   2. CỘT TRÁI FLATSOME -> FULL WIDTH
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-order.row
+> .large-7.col {
+    display: block !important;
+
+    float: none !important;
+
+    flex: none !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    flex-basis: 100% !important;
+
+    margin: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+
+/* ----------------------------------------------------------
+   3. CỘT PHẢI FLATSOME -> LOẠI BỎ HOÀN TOÀN
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-order.row
+> .large-5.col {
+    display: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   4. PREMIUM HERO
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-order.row
+> .large-7.col
+> .hyphuc-vnpay-success {
+    float: none !important;
+
+    width: 100% !important;
+    max-width: 1000px !important;
+
+    margin:
+        20px auto 44px !important;
+}
+
+
+/* ----------------------------------------------------------
+   5. ORDER DETAILS
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-order.row
+> .large-7.col
+> .woocommerce-order-details {
+    float: none !important;
+
+    clear: both !important;
+
+    width: 100% !important;
+    max-width: 1000px !important;
+
+    margin:
+        0 auto 24px !important;
+
+    padding:
+        34px 38px !important;
+}
+
+
+/* ----------------------------------------------------------
+   6. CUSTOMER DETAILS
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-order.row
+> .large-7.col
+> .woocommerce-customer-details {
+    float: none !important;
+
+    clear: both !important;
+
+    width: 100% !important;
+    max-width: 1000px !important;
+
+    margin:
+        0 auto 50px !important;
+}
+
+
+/* ----------------------------------------------------------
+   7. HAI CARD ĐỊA CHỈ
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-columns--addresses {
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 20px !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+}
+
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-column {
+    float: none !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+}
+
+
+/* ----------------------------------------------------------
+   8. ORDER TABLE - TẬN DỤNG KHÔNG GIAN MỚI
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.product-name {
+    width: 72% !important;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+.product-total {
+    width: 28% !important;
+
+    text-align: right !important;
+}
+
+
+.woocommerce-order-received
+.woocommerce-table--order-details
+tfoot td {
+    text-align: right;
+}
+
+
+/* ----------------------------------------------------------
+   9. MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 849px) {
+
+    .woocommerce-order-received
+    .woocommerce-order.row {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-order.row
+    > .large-7.col
+    > .hyphuc-vnpay-success {
+        max-width: 100% !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-order.row
+    > .large-7.col
+    > .woocommerce-order-details {
+        max-width: 100% !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-order.row
+    > .large-7.col
+    > .woocommerce-customer-details {
+        max-width: 100% !important;
+    }
+}
+
+
+@media (max-width: 549px) {
+
+    .woocommerce-order-received
+    .woocommerce-order.row {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-customer-details
+    .woocommerce-columns--addresses {
+        grid-template-columns:
+            1fr !important;
+
+        gap: 14px !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-order.row
+    > .large-7.col
+    > .woocommerce-order-details {
+        padding:
+            22px 18px !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-table--order-details
+    .product-name {
+        width: 64% !important;
+    }
+
+
+    .woocommerce-order-received
+    .woocommerce-table--order-details
+    .product-total {
+        width: 36% !important;
+    }
+}
+
+/*
+ * ==========================================================
+ * HYPHUC SEPAY - PREMIUM VIETQR PAYMENT
+ * Trà Hỷ Phúc
+ * ==========================================================
+ */
+
+
+/* ==========================================================
+   1. PAYMENT CONTAINER
+   ========================================================== */
+
+.hyphuc-sepay-payment {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 20px auto 44px;
+    padding: 48px 50px;
+
+    background:
+        radial-gradient(
+            circle at 8% 0%,
+            rgba(216, 191, 145, 0.16),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            rgba(82, 115, 91, 0.07),
+            transparent 28%
+        ),
+        linear-gradient(
+            145deg,
+            #fffefa 0%,
+            #fbf6ed 100%
+        );
+
+    border:
+        1px solid var(--hyphuc-border);
+
+    border-radius: 28px;
+
+    box-shadow:
+        var(--hyphuc-shadow);
+}
+
+
+/*
+ * Gold accent phía trên.
+ */
+
+.hyphuc-sepay-payment::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    top: 0;
+    left: 50%;
+
+    width: 130px;
+    height: 3px;
+
+    transform: translateX(-50%);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--hyphuc-gold),
+            transparent
+        );
+}
+
+
+/*
+ * Decorative glow.
+ */
+
+.hyphuc-sepay-payment::after {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    width: 260px;
+    height: 260px;
+
+    top: -150px;
+    right: -110px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(185, 150, 91, 0.09);
+
+    filter: blur(2px);
+}
+
+
+/* ==========================================================
+   2. HEADER
+   ========================================================== */
+
+.hyphuc-sepay-payment__header {
+    max-width: 680px;
+
+    margin:
+        0 auto 36px;
+
+    text-align: center;
+}
+
+
+.hyphuc-sepay-payment__eyebrow {
+    margin-bottom: 10px;
+
+    color: var(--hyphuc-gold);
+
+    font-size: 11px;
+    line-height: 1.4;
+
+    font-weight: 700;
+
+    letter-spacing: 0.20em;
+
+    text-transform: uppercase;
+}
+
+
+.hyphuc-sepay-payment__title {
+    margin:
+        0 0 13px !important;
+
+    color:
+        var(--hyphuc-brown-950);
+
+    font-size:
+        clamp(28px, 4vw, 40px);
+
+    line-height: 1.15;
+
+    font-weight: 700;
+
+    letter-spacing: -0.025em;
+}
+
+
+.hyphuc-sepay-payment__message {
+    max-width: 600px;
+
+    margin:
+        0 auto 19px !important;
+
+    color:
+        var(--hyphuc-muted);
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ==========================================================
+   3. WAITING STATUS
+   ========================================================== */
+
+.hyphuc-sepay-payment__status {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    color:
+        var(--hyphuc-brown-700);
+
+    background:
+        rgba(185, 150, 91, 0.10);
+
+    border:
+        1px solid rgba(185, 150, 91, 0.20);
+
+    border-radius: 999px;
+
+    font-size: 13px;
+    line-height: 1;
+
+    font-weight: 700;
+}
+
+
+.hyphuc-sepay-payment__status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        var(--hyphuc-gold);
+
+    box-shadow:
+        0 0 0 4px rgba(185, 150, 91, 0.10);
+}
+
+
+/* ==========================================================
+   4. MAIN CONTENT
+   ========================================================== */
+
+.hyphuc-sepay-payment__content {
+    display: grid;
+
+    grid-template-columns:
+        minmax(260px, 0.85fr)
+        minmax(0, 1.15fr);
+
+    gap: 34px;
+
+    align-items: center;
+
+    max-width: 820px;
+
+    margin: 0 auto;
+}
+
+
+/* ==========================================================
+   5. QR CARD
+   ========================================================== */
+
+.hyphuc-sepay-payment__qr-card {
+    padding: 20px;
+
+    background:
+        rgba(255, 255, 255, 0.76);
+
+    border:
+        1px solid rgba(67, 43, 33, 0.09);
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 12px 32px rgba(55, 34, 25, 0.06);
+
+    text-align: center;
+}
+
+
+.hyphuc-sepay-payment__qr {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+
+    padding: 10px;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+}
+
+
+.hyphuc-sepay-payment__qr img {
+    display: block;
+
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+
+    margin: 0 auto;
+
+    border-radius: 10px;
+}
+
+
+.hyphuc-sepay-payment__qr-hint {
+    margin:
+        13px 0 0 !important;
+
+    color:
+        var(--hyphuc-muted);
+
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+
+/* ==========================================================
+   6. PAYMENT DETAILS
+   ========================================================== */
+
+.hyphuc-sepay-payment__details {
+    min-width: 0;
+}
+
+
+.hyphuc-sepay-payment__detail {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 15px 0;
+
+    border-bottom:
+        1px solid rgba(67, 43, 33, 0.08);
+}
+
+
+.hyphuc-sepay-payment__detail:first-child {
+    padding-top: 0;
+}
+
+
+.hyphuc-sepay-payment__label {
+    flex: 0 0 auto;
+
+    color:
+        var(--hyphuc-muted);
+
+    font-size: 11px;
+    line-height: 1.4;
+
+    font-weight: 700;
+
+    letter-spacing: 0.07em;
+
+    text-transform: uppercase;
+}
+
+
+.hyphuc-sepay-payment__value {
+    min-width: 0;
+
+    color:
+        var(--hyphuc-brown-950);
+
+    font-size: 16px;
+    line-height: 1.4;
+
+    font-weight: 700;
+
+    text-align: right;
+
+    overflow-wrap: anywhere;
+}
+
+
+.hyphuc-sepay-payment__value--amount {
+    color:
+        var(--hyphuc-brown-900);
+
+    font-size: 21px;
+}
+
+
+.hyphuc-sepay-payment__value--amount
+.woocommerce-Price-amount {
+    color:
+        var(--hyphuc-brown-900);
+}
+
+
+.hyphuc-sepay-payment__value--code {
+    display: inline-block;
+
+    padding: 6px 10px;
+
+    color:
+        var(--hyphuc-brown-900);
+
+    background:
+        rgba(185, 150, 91, 0.10);
+
+    border:
+        1px solid rgba(185, 150, 91, 0.16);
+
+    border-radius: 8px;
+
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        Monaco,
+        Consolas,
+        monospace;
+
+    font-size: 15px;
+
+    letter-spacing: 0.04em;
+}
+
+
+/* ==========================================================
+   7. PAYMENT NOTICE
+   ========================================================== */
+
+.hyphuc-sepay-payment__notice {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 11px;
+
+    margin-top: 22px;
+
+    padding: 15px 16px;
+
+    color:
+        var(--hyphuc-brown-700);
+
+    background:
+        rgba(185, 150, 91, 0.08);
+
+    border:
+        1px solid rgba(185, 150, 91, 0.16);
+
+    border-radius: 13px;
+}
+
+
+.hyphuc-sepay-payment__notice-icon {
+    display: flex;
+
+    flex: 0 0 auto;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 22px;
+    height: 22px;
+
+    color:
+        var(--hyphuc-brown-800);
+
+    background:
+        rgba(185, 150, 91, 0.18);
+
+    border-radius: 50%;
+
+    font-size: 12px;
+    line-height: 1;
+
+    font-weight: 800;
+}
+
+
+.hyphuc-sepay-payment__notice p {
+    margin: 0 !important;
+
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+
+.hyphuc-sepay-payment__notice strong {
+    color:
+        var(--hyphuc-brown-900);
+}
+
+
+/* ==========================================================
+   8. AUTO CHECK MESSAGE
+   ========================================================== */
+
+.hyphuc-sepay-payment__auto-check {
+    position: relative;
+
+    margin:
+        15px 0 0 !important;
+
+    padding-left: 18px;
+
+    color:
+        var(--hyphuc-muted);
+
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+.hyphuc-sepay-payment__auto-check::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0.55em;
+    left: 2px;
+
+    width: 6px;
+    height: 6px;
+
+    background:
+        var(--hyphuc-success);
+
+    border-radius: 50%;
+
+    animation:
+        hyphuc-sepay-pulse
+        1.8s ease-in-out infinite;
+}
+
+
+@keyframes hyphuc-sepay-pulse {
+
+    0%,
+    100% {
+        opacity: 0.35;
+
+        box-shadow:
+            0 0 0 0
+            rgba(82, 115, 91, 0);
+    }
+
+    50% {
+        opacity: 1;
+
+        box-shadow:
+            0 0 0 5px
+            rgba(82, 115, 91, 0.08);
+    }
+}
+
+
+/* ==========================================================
+   9. ENTRANCE
+   ========================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .hyphuc-sepay-payment {
+        animation:
+            hyphuc-sepay-enter
+            520ms
+            cubic-bezier(0.22, 1, 0.36, 1)
+            both;
+    }
+}
+
+
+@keyframes hyphuc-sepay-enter {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* ==========================================================
+   10. TABLET
+   ========================================================== */
+
+@media (max-width: 849px) {
+
+    .hyphuc-sepay-payment {
+        padding:
+            42px 30px 36px;
+
+        border-radius: 24px;
+    }
+
+
+    .hyphuc-sepay-payment__content {
+        grid-template-columns:
+            minmax(220px, 0.8fr)
+            minmax(0, 1.2fr);
+
+        gap: 25px;
+    }
+
+
+    .hyphuc-sepay-payment__qr-card {
+        padding: 16px;
+    }
+
+}
+
+
+/* ==========================================================
+   11. MOBILE
+   ========================================================== */
+
+@media (max-width: 549px) {
+
+    .hyphuc-sepay-payment {
+        margin:
+            5px auto 28px;
+
+        padding:
+            34px 18px 25px;
+
+        border-radius: 20px;
+    }
+
+
+    .hyphuc-sepay-payment__header {
+        margin-bottom: 27px;
+    }
+
+
+    .hyphuc-sepay-payment__eyebrow {
+        font-size: 10px;
+
+        letter-spacing: 0.16em;
+    }
+
+
+    .hyphuc-sepay-payment__title {
+        font-size: 28px;
+    }
+
+
+    .hyphuc-sepay-payment__message {
+        font-size: 14px;
+    }
+
+
+    .hyphuc-sepay-payment__content {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    .hyphuc-sepay-payment__qr-card {
+        max-width: 330px;
+
+        width: 100%;
+
+        margin: 0 auto;
+
+        padding: 15px;
+    }
+
+
+    .hyphuc-sepay-payment__qr img {
+        max-width: 270px;
+    }
+
+
+    .hyphuc-sepay-payment__detail {
+        gap: 15px;
+
+        padding: 14px 0;
+    }
+
+
+    .hyphuc-sepay-payment__label {
+        font-size: 9px;
+
+        letter-spacing: 0.06em;
+    }
+
+
+    .hyphuc-sepay-payment__value {
+        font-size: 15px;
+    }
+
+
+    .hyphuc-sepay-payment__value--amount {
+        font-size: 19px;
+    }
+
+
+    .hyphuc-sepay-payment__value--code {
+        font-size: 13px;
+    }
+
+
+    .hyphuc-sepay-payment__notice {
+        margin-top: 19px;
+
+        padding: 14px;
+    }
+
+}
+
+
+/* ==========================================================
+   12. ACCESSIBILITY
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hyphuc-sepay-payment__auto-check::before {
+        animation: none;
+    }
+
+}
+
+/* ==========================================================
+ * HYPHUC SEPAY - COPY TRANSFER CONTENT
+ * ========================================================== */
+
+.hyphuc-sepay-payment__transfer-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    width: 100%;
+}
+
+.hyphuc-sepay-payment__transfer-content
+.hyphuc-sepay-payment__value--code {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: block;
+    text-align: right;
+}
+
+.hyphuc-sepay-payment__copy {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    height: 30px;
+
+    margin: 0 !important;
+    padding: 0 9px !important;
+
+    border: 1px solid var(--hyphuc-border);
+    border-radius: 7px;
+
+    background: #ffffff;
+    color: var(--hyphuc-brown);
+
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+
+    cursor: pointer;
+    box-shadow: none;
+
+    transition:
+        background-color 0.18s ease,
+        border-color 0.18s ease,
+        color 0.18s ease;
+}
+
+.hyphuc-sepay-payment__copy:hover {
+    background: var(--hyphuc-cream);
+    border-color: var(--hyphuc-gold);
+    color: var(--hyphuc-brown);
+}
+
+.hyphuc-sepay-payment__copy:focus-visible {
+    outline: 2px solid var(--hyphuc-gold);
+    outline-offset: 2px;
+}
+
+.hyphuc-sepay-payment__copy-icon {
+    font-size: 12px;
+    line-height: 1;
+}
+
+.hyphuc-sepay-payment__copy.is-copied {
+    background: rgba(72, 125, 82, 0.09);
+    border-color: rgba(72, 125, 82, 0.30);
+    color: var(--hyphuc-success);
+}
+
+@media (max-width: 549px) {
+
+    .hyphuc-sepay-payment__transfer-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hyphuc-sepay-payment__transfer-content
+    .hyphuc-sepay-payment__value--code {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hyphuc-sepay-payment__copy {
+        width: 100%;
+    }
+}
+
+/*
+ * ==========================================================
+ * HYPHUC - THANK YOU SHIPPING ADDRESS ONLY
+ * ==========================================================
+ *
+ * Trên trang Order Received:
+ * - Ẩn Billing Address khỏi giao diện khách hàng.
+ * - Vẫn giữ nguyên Billing trong WooCommerce / database.
+ * - Shipping Address chiếm toàn bộ chiều rộng.
+ * - Không ảnh hưởng Checkout hoặc WooCommerce Admin.
+ * ==========================================================
+ */
+
+
+/* ----------------------------------------------------------
+   1. ẨN BILLING ADDRESS CHỈ TRÊN ORDER RECEIVED
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-column--billing-address {
+    display: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   2. ADDRESS CONTAINER CHỈ CÒN 1 CỘT
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-columns--addresses {
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 1fr) !important;
+
+    gap: 0 !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+}
+
+
+/* ----------------------------------------------------------
+   3. SHIPPING ADDRESS FULL WIDTH
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-column--shipping-address {
+    display: block !important;
+
+    float: none !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0 !important;
+
+    padding:
+        30px 32px !important;
+}
+
+
+/* ----------------------------------------------------------
+   4. SHIPPING ADDRESS - GIỚI HẠN CHIỀU DÀI DÒNG
+   ----------------------------------------------------------
+   Card full width nhưng nội dung không kéo thành dòng quá dài.
+   ---------------------------------------------------------- */
+
+.woocommerce-order-received
+.woocommerce-customer-details
+.woocommerce-column--shipping-address
+address {
+    max-width: 720px;
+
+    margin: 0 !important;
+
+    color: var(--hyphuc-muted);
+
+    font-style: normal;
+
+    line-height: 1.85;
+}
+
+
+/* ----------------------------------------------------------
+   5. MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 549px) {
+
+    .woocommerce-order-received
+    .woocommerce-customer-details
+    .woocommerce-column--shipping-address {
+        padding:
+            23px 20px !important;
+    }
+
+}

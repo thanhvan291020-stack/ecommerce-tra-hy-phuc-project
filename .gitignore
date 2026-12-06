@@ -1,0 +1,77 @@
+# Database dumps
+*.sql
+*.sql.gz
+*.sql.bz2
+*.sql.xz
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Keep LiteSpeed plugin table schemas
+!**/wp-content/plugins/litespeed-cache/src/data_structure/*.sql
+
+# Production configuration and credentials
+wp-config.php
+.env
+.env.*
+!.env.example
+!.env.*.example
+.htpasswd
+.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Archives and backups
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.wpress
+*.jpa
+*.jps
+*.bak
+*.bk
+*.old
+*~
+
+# Logs
+*.log
+error_log
+
+# Uploaded files and private data
+**/wp-content/uploads/
+
+# Cache and temporary files
+**/wp-content/cache/
+**/wp-content/litespeed/
+**/wp-content/upgrade/
+**/wp-content/upgrade-temp-backup/
+**/wp-content/temp-write-test-*
+
+# Backup directories
+**/wp-content/ai1wm-backups/
+**/wp-content/updraft/
+**/wp-content/wpvividbackups/
+**/wp-content/backups/
+**/wp-content/backup-db/
+**/wp-content/wflogs/
+
+# Duplicate source file
+**/wp-content/plugins/HyPhuc-AI/public/chat-widget - Backup.php
+
+# Pending distribution-rights verification
+**/wp-content/themes/flatsome/
+**/wp-content/plugins/flatsome-coupon-tickets/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,103 @@
+/**
+ * HyPhuc Payment Gateway
+ * Checkout Payment Icons
+ *
+ * Radio | Payment Title | Gateway Logo
+ * WooCommerce Classic Checkout
+ */
+
+/* 1. Radio và tên phương thức cùng hàng */
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.wc_payment_method {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 8px;
+}
+
+/* 2. Radio nằm bên trái */
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.wc_payment_method > input.input-radio {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    position: static !important;
+}
+
+/* 3. Tên phương thức và logo cùng hàng */
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.wc_payment_method > label {
+    display: flex !important;
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto !important;
+    margin: 0 !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* 4. Kích thước logo của 4 cổng thanh toán */
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.payment_method_hyphuc_vnpay > label img,
+
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.payment_method_hyphuc_sepay > label img,
+
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.payment_method_hyphuc_paypal > label img,
+
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.payment_method_hyphuc_2c2p > label img {
+    width: 75px !important;
+    max-width: 75px !important;
+    height: auto !important;
+    max-height: 32px !important;
+    object-fit: contain;
+    float: none !important;
+    margin: 0 !important;
+    flex-shrink: 0;
+}
+
+/* 5. Mô tả thanh toán xuống hàng riêng */
+.woocommerce-checkout
+#payment
+ul.payment_methods
+li.wc_payment_method > .payment_box {
+    flex: 0 0 100%;
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* 6. Tối ưu trên điện thoại */
+@media (max-width: 480px) {
+    .woocommerce-checkout
+    #payment
+    ul.payment_methods
+    li.wc_payment_method > label {
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    .woocommerce-checkout
+    #payment
+    ul.payment_methods
+    li.wc_payment_method > label img {
+        max-width: 58px !important;
+        max-height: 28px !important;
+    }
+}
