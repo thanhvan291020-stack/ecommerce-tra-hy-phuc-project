@@ -1,0 +1,356 @@
+2026-11-21T00:05:41+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T00:05:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T00:05:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T00:05:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T00:05:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T00:05:41+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T00:05:42+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T00:05:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T00:05:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T00:05:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T00:05:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T00:05:43+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T00:05:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T00:05:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T00:05:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T00:05:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T00:05:43+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T01:32:47+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T01:32:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T01:32:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T01:32:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T01:32:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T01:32:47+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T03:43:23+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T03:43:23+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T03:43:23+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T03:43:23+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T03:43:23+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T03:43:23+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T03:50:39+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T03:50:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T03:50:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T03:50:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T03:50:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T03:50:39+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T03:50:39+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T03:50:39+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T03:50:39+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T03:50:39+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T03:50:39+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T03:50:40+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T03:50:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T03:50:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T03:50:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T03:50:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T03:50:40+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T04:38:12+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T04:38:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T04:38:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T04:38:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T04:38:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T04:38:12+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T06:47:09+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T06:47:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T06:47:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T06:47:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T06:47:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T06:47:09+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T07:19:28+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T07:19:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T07:19:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T07:19:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T07:19:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T07:19:28+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T07:19:29+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T07:19:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T07:19:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T07:19:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T07:19:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T07:19:29+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T08:55:39+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T08:55:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T08:55:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T08:55:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T08:55:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T08:55:39+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T10:09:17+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T10:09:17+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T10:09:17+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T10:09:17+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T10:09:17+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T10:09:17+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T10:09:18+00:00 INFO SePay Webhook DEBUG: rest_api_init đã chạy.
+2026-11-21T10:09:18+00:00 INFO SePay Webhook DEBUG: Kiểm tra class. | {"class_exists":true}
+2026-11-21T10:09:18+00:00 INFO SePay Webhook DEBUG: Đã gọi register().
+2026-11-21T10:09:18+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T10:09:18+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T10:09:18+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T10:09:18+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T10:09:18+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T10:09:19+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T10:09:19+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T10:09:19+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T10:09:19+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T10:09:19+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T10:09:19+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T10:13:37+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T10:13:37+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T10:13:37+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T10:13:37+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T10:13:37+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T10:13:37+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T10:13:37+00:00 INFO SePay Webhook DEBUG: rest_api_init đã chạy.
+2026-11-21T10:13:37+00:00 INFO SePay Webhook DEBUG: Kiểm tra class. | {"class_exists":true}
+2026-11-21T10:13:37+00:00 INFO SePay Webhook DEBUG: Đã gọi register().
+2026-11-21T10:13:38+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T10:13:38+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T10:13:38+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T10:13:38+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T10:13:38+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T10:13:39+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T10:13:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T10:13:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T10:13:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T10:13:39+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T10:13:39+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T11:04:13+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T11:04:13+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T11:04:13+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T11:04:13+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T11:04:13+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T11:04:13+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T11:38:47+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T11:38:47+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T11:38:47+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T11:38:47+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T11:38:47+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T11:38:48+00:00 INFO SePay Webhook DEBUG: rest_api_init đã chạy.
+2026-11-21T11:38:48+00:00 INFO SePay Webhook DEBUG: Kiểm tra class. | {"class_exists":true}
+2026-11-21T11:38:48+00:00 INFO SePay Webhook DEBUG: Đã gọi register().
+2026-11-21T11:38:48+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T11:38:48+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T11:38:48+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T11:38:48+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T11:38:48+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T11:38:48+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T11:38:48+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T11:38:48+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T11:38:48+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T11:38:48+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T11:38:48+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:14:50+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:14:50+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:14:50+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:14:50+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:14:50+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:14:50+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:14:51+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:14:51+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:14:51+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:14:51+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:14:51+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:14:51+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:20:01+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:20:01+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:20:01+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:20:01+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:20:01+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:20:01+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:20:02+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:20:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:20:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:20:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:20:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:20:02+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:20:03+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:20:03+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:20:03+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:20:03+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:20:03+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:20:03+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:20:08+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:20:08+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:20:08+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:20:08+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:20:08+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:20:08+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:20:09+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:20:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:20:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:20:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:20:09+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:20:09+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:20:10+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:20:10+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:20:10+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:20:10+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:20:10+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:20:10+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:20:12+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:20:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:20:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:20:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:20:12+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:20:12+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:34:00+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:34:00+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:34:00+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:34:00+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:34:00+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:34:00+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:34:02+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:34:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:34:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:34:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:34:02+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:34:02+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:47:57+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:47:57+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:47:57+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:47:57+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:47:57+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:47:57+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T12:47:57+00:00 INFO SePay Webhook DEBUG: rest_api_init đã chạy.
+2026-11-21T12:47:57+00:00 INFO SePay Webhook DEBUG: Kiểm tra class. | {"class_exists":true}
+2026-11-21T12:47:57+00:00 INFO SePay Webhook DEBUG: Đã gọi register().
+2026-11-21T12:47:57+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T12:47:57+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T12:47:57+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T12:47:57+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T12:47:57+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T12:47:58+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T12:47:58+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T12:47:58+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T12:47:58+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T12:47:58+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T12:47:58+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:05:28+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:05:28+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:05:28+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:05:28+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:05:28+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:05:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:05:28+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T13:05:29+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:05:29+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:05:29+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:05:29+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:05:29+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:09:35+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:09:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:09:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:09:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:09:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:09:35+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:50:27+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:50:27+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:50:27+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:50:27+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:50:27+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:50:27+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T13:50:28+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T13:50:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T13:50:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T13:50:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T13:50:28+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T13:50:28+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T15:14:36+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T15:14:36+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T15:14:36+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T15:14:36+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T15:14:36+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T15:14:36+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T17:26:46+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T17:26:46+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T17:26:46+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T17:26:46+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T17:26:46+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T17:26:46+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T17:54:39+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T17:54:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T17:54:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T17:54:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T17:54:40+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T17:54:40+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T17:54:41+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T17:54:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T17:54:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T17:54:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T17:54:41+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T17:54:41+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T17:54:42+00:00 INFO WooCommerce Gateway Filter đã được gọi. | {"wc_payment_gateway_exists":true}
+2026-11-21T17:54:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc VNPay vào danh sách gateway.
+2026-11-21T17:54:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc SePay vào danh sách gateway.
+2026-11-21T17:54:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc PayPal vào danh sách gateway.
+2026-11-21T17:54:42+00:00 INFO WooCommerce Gateway Filter: Đã thêm HyPhuc 2C2P vào danh sách gateway.
+2026-11-21T17:54:44+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T17:54:44+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T17:54:44+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T17:54:44+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T17:54:44+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T17:54:44+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T19:32:04+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T19:32:04+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T19:32:04+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T19:32:04+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T19:32:04+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T19:32:04+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T19:34:43+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T19:34:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T19:34:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T19:34:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T19:34:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T19:34:43+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T21:42:43+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T21:42:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T21:42:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T21:42:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T21:42:43+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T21:42:43+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}
+2026-11-21T23:48:35+00:00 INFO VNPay Config hoạt động bình thường. | {"configured":true,"tmn_code":"P8273UFP","version":"2.1.0","command":"pay","currency":"VND"}
+2026-11-21T23:48:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"vnpay"}
+2026-11-21T23:48:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"sepay"}
+2026-11-21T23:48:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_paypal"}
+2026-11-21T23:48:35+00:00 INFO Đăng ký Payment Gateway thành công. | {"gateway":"hyphuc_2c2p"}
+2026-11-21T23:48:35+00:00 INFO HyPhuc Payment Gateway Core + VNPay + SePay + PayPal hoạt động bình thường. | {"gateway_count":4,"vnpay_registered":true,"sepay_registered":true,"paypal_registered":true,"2c2p_registered":true}

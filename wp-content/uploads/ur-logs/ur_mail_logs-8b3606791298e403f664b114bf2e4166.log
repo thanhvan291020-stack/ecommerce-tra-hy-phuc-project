@@ -1,0 +1,551 @@
+2026-08-18T00:24:58+07:00 NOTICE =============== Email Sending Start ================
+2026-08-18T00:24:58+07:00 DEBUG Email details:
+{
+    "to": "thanhvan291020@gmail.com",
+    "subject": "Welcome to Tr\u00e0 H\u1ef7 Ph\u00fac!",
+    "template_id": null
+}
+2026-08-18T00:24:58+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-18T00:24:58+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "Kh\u00f4ng th\u1ec3 kh\u1edfi t\u1ea1o h\u00e0m th\u01b0.",
+    "to": [
+        "thanhvan291020@gmail.com"
+    ],
+    "subject": "Welcome to Tr\u00e0 H\u1ef7 Ph\u00fac!",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-08-18T00:24:58+07:00 ERROR wp_mail() returned false. Email could not be sent.
+2026-08-18T00:24:58+07:00 NOTICE =============== Email Sending Start ================
+2026-08-18T00:24:58+07:00 DEBUG Email details:
+{
+    "to": "tranhoangtan2983@gmail.com",
+    "subject": "A Member registration: hayate ",
+    "template_id": null
+}
+2026-08-18T00:24:58+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-18T00:24:58+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "Kh\u00f4ng th\u1ec3 kh\u1edfi t\u1ea1o h\u00e0m th\u01b0.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "A Member registration: hayate ",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-08-18T00:24:58+07:00 ERROR wp_mail() returned false. Email could not be sent.
+2026-08-18T00:46:35+07:00 NOTICE =============== Email Sending Start ================
+2026-08-18T00:46:35+07:00 DEBUG Email details:
+{
+    "to": "hoangtan.lenart@gmail.com",
+    "subject": "Confirm Your Email Address",
+    "template_id": null
+}
+2026-08-18T00:46:35+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-18T00:46:35+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "Kh\u00f4ng th\u1ec3 kh\u1edfi t\u1ea1o h\u00e0m th\u01b0.",
+    "to": [
+        "hoangtan.lenart@gmail.com"
+    ],
+    "subject": "Confirm Your Email Address",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-08-18T00:46:35+07:00 ERROR wp_mail() returned false. Email could not be sent.
+2026-08-18T00:46:35+07:00 NOTICE =============== Email Sending Start ================
+2026-08-18T00:46:35+07:00 DEBUG Email details:
+{
+    "to": "tranhoangtan2983@gmail.com",
+    "subject": "A Member registration: test1 ",
+    "template_id": null
+}
+2026-08-18T00:46:35+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-18T00:46:35+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "Kh\u00f4ng th\u1ec3 kh\u1edfi t\u1ea1o h\u00e0m th\u01b0.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "A Member registration: test1 ",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-08-18T00:46:35+07:00 ERROR wp_mail() returned false. Email could not be sent.
+2026-08-18T00:50:25+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-18T00:50:25+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "Kh\u00f4ng th\u1ec3 kh\u1edfi t\u1ea1o h\u00e0m th\u01b0.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "User Registration & Membership: Test email from Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-08-18T01:11:06+07:00 NOTICE =============== Email Sending Start ================
+2026-08-18T01:11:06+07:00 DEBUG Email details:
+{
+    "to": "chanhchua2908@gmail.com",
+    "subject": "Confirm Your Email Address",
+    "template_id": null
+}
+2026-08-18T01:11:10+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-18T01:11:10+07:00 NOTICE =============== Email Sending Start ================
+2026-08-18T01:11:10+07:00 DEBUG Email details:
+{
+    "to": "tranhoangtan2983@gmail.com",
+    "subject": "A Member registration: test2 ",
+    "template_id": null
+}
+2026-08-18T01:11:15+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-18T01:11:31+07:00 NOTICE =============== Email Sending Start ================
+2026-08-18T01:11:31+07:00 DEBUG Email details:
+{
+    "to": "chanhchua2908@gmail.com",
+    "subject": "Welcome to Tr\u00e0 H\u1ef7 Ph\u00fac!",
+    "template_id": null
+}
+2026-08-18T01:11:35+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-19T11:29:18+07:00 NOTICE =============== Email Sending Start ================
+2026-08-19T11:29:18+07:00 DEBUG Email details:
+{
+    "to": "longnp2409@gmail.com",
+    "subject": "Confirm Your Email Address",
+    "template_id": null
+}
+2026-08-19T11:29:23+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-19T11:29:23+07:00 NOTICE =============== Email Sending Start ================
+2026-08-19T11:29:23+07:00 DEBUG Email details:
+{
+    "to": "tranhoangtan2983@gmail.com",
+    "subject": "A Member registration: longnp ",
+    "template_id": null
+}
+2026-08-19T11:29:27+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-23T02:15:23+07:00 NOTICE =============== Email Sending Start ================
+2026-08-23T02:15:23+07:00 DEBUG Email details:
+{
+    "to": "longnp2409@gmail.com",
+    "subject": "Confirm Your Email Address",
+    "template_id": null
+}
+2026-08-23T02:15:27+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-23T02:16:02+07:00 NOTICE =============== Email Sending Start ================
+2026-08-23T02:16:02+07:00 DEBUG Email details:
+{
+    "to": "longnp2409@gmail.com",
+    "subject": "Welcome to Tr\u00e0 H\u1ef7 Ph\u00fac!",
+    "template_id": null
+}
+2026-08-23T02:16:06+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-27T02:00:38+07:00 NOTICE =============== Email Sending Start ================
+2026-08-27T02:00:38+07:00 DEBUG Email details:
+{
+    "to": "longnguyen.87234020044@st.ueh.edu.vn",
+    "subject": "Confirm Your Email Address",
+    "template_id": null
+}
+2026-08-27T02:00:43+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-27T02:00:43+07:00 NOTICE =============== Email Sending Start ================
+2026-08-27T02:00:43+07:00 DEBUG Email details:
+{
+    "to": "tranhoangtan2983@gmail.com",
+    "subject": "A Member registration: Long ",
+    "template_id": null
+}
+2026-08-27T02:00:47+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-29T23:21:48+07:00 NOTICE =============== Email Sending Start ================
+2026-08-29T23:21:48+07:00 DEBUG Email details:
+{
+    "to": "vannguyen.88243020313@st.ueh.edu.vn",
+    "subject": "Confirm Your Email Address",
+    "template_id": null
+}
+2026-08-29T23:21:52+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-29T23:21:52+07:00 NOTICE =============== Email Sending Start ================
+2026-08-29T23:21:52+07:00 DEBUG Email details:
+{
+    "to": "tranhoangtan2983@gmail.com",
+    "subject": "A Member registration: Lucia ",
+    "template_id": null
+}
+2026-08-29T23:21:55+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-30T00:01:58+07:00 NOTICE =============== Email Sending Start ================
+2026-08-30T00:01:58+07:00 DEBUG Email details:
+{
+    "to": "vannguyen.88243020313@st.ueh.edu.vn",
+    "subject": "X\u00e1c nh\u1eadn \u0111\u1ecba ch\u1ec9 email c\u1ee7a b\u1ea1n",
+    "template_id": null
+}
+2026-08-30T00:02:03+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-30T00:02:03+07:00 NOTICE =============== Email Sending Start ================
+2026-08-30T00:02:03+07:00 DEBUG Email details:
+{
+    "to": "tranhoangtan2983@gmail.com",
+    "subject": "A Member registration: Lucy ",
+    "template_id": null
+}
+2026-08-30T00:02:07+07:00 SUCCESS =============== Email send request completed successfully ===============
+2026-08-30T00:03:10+07:00 NOTICE =============== Email Sending Start ================
+2026-08-30T00:03:10+07:00 DEBUG Email details:
+{
+    "to": "vannguyen.88243020313@st.ueh.edu.vn",
+    "subject": "Ch\u00e0o m\u1eebng b\u1ea1n \u0111\u1ebfn v\u1edbi Tr\u00e0 H\u1ef7 Ph\u00fac!",
+    "template_id": null
+}
+2026-08-30T00:03:12+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-30T00:03:12+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "vannguyen.88243020313@st.ueh.edu.vn"
+    ],
+    "subject": "Ch\u00e0o m\u1eebng b\u1ea1n \u0111\u1ebfn v\u1edbi Tr\u00e0 H\u1ef7 Ph\u00fac!",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-08-30T22:13:33+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-30T22:13:33+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-08-30T22:14:00+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-30T22:14:00+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-08-30T22:14:52+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-30T22:14:52+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-08-30T22:16:16+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-30T22:16:16+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-08-30T22:16:29+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-30T22:16:29+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-08-31T00:28:30+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-08-31T00:28:30+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Activity Log Highlight from trahyphuc.com on 24\/08\/2026 - 30\/08\/2026",
+    "headers": [],
+    "attachments": []
+}
+2026-09-01T01:28:16+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-01T01:28:16+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "[Tr\u00e0 H\u1ef7 Ph\u00fac] Trang web c\u1ee7a b\u1ea1n \u0111ang g\u1eb7p s\u1ef1 c\u1ed1 k\u1ef9 thu\u1eadt",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-09-02T14:05:02+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-02T14:05:02+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-02T17:39:50+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-02T17:39:50+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-02T20:55:17+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-02T20:55:17+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "[Tr\u00e0 H\u1ef7 Ph\u00fac] Trang web c\u1ee7a b\u1ea1n \u0111ang g\u1eb7p s\u1ef1 c\u1ed1 k\u1ef9 thu\u1eadt",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-09-03T08:15:48+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-03T08:15:48+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-03T20:30:33+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-03T20:30:33+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-03T20:30:36+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-03T20:30:36+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-03T20:30:48+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-03T20:30:48+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-04T02:54:44+07:00 NOTICE =============== Email Sending Start ================
+2026-09-04T02:54:44+07:00 DEBUG Email details:
+{
+    "to": "longnguyen.87234020044@st.ueh.edu.vn",
+    "subject": "X\u00e1c nh\u1eadn \u0111\u1ecba ch\u1ec9 email c\u1ee7a b\u1ea1n",
+    "template_id": null
+}
+2026-09-04T02:54:49+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-04T02:54:49+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "longnguyen.87234020044@st.ueh.edu.vn"
+    ],
+    "subject": "X\u00e1c nh\u1eadn \u0111\u1ecba ch\u1ec9 email c\u1ee7a b\u1ea1n",
+    "headers": [],
+    "attachments": [
+        ""
+    ]
+}
+2026-09-28T09:33:59+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:33:59+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:35:44+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:35:44+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:36:16+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:36:16+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:36:41+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:36:41+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:36:52+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:36:52+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:37:05+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:37:05+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:37:20+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:37:20+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:37:28+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:37:28+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:37:36+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:37:36+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:37:50+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:37:50+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Your login confirmation code for Tr\u00e0 H\u1ef7 Ph\u00fac",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:38:42+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:38:42+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Fluent SMTP: Email th\u1eed nghi\u1ec7m - Tr\u00e0 H\u1ef7 Ph\u00fac - HTML Version",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:39:57+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:39:57+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Fluent SMTP: Email th\u1eed nghi\u1ec7m - Tr\u00e0 H\u1ef7 Ph\u00fac - HTML Version",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:40:06+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:40:06+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Fluent SMTP: Email th\u1eed nghi\u1ec7m - Tr\u00e0 H\u1ef7 Ph\u00fac - HTML Version",
+    "headers": [],
+    "attachments": []
+}
+2026-09-28T09:41:27+07:00 DEBUG Mail action ***wp_mail_failed*** triggered. Callback function :: ***ur_email_send_failed_handler()***
+2026-09-28T09:41:27+07:00 ERROR Mail send failed. Details:
+{
+    "reason": "L\u1ed7i SMTP: Kh\u00f4ng th\u1ec3 x\u00e1c th\u1ef1c.",
+    "to": [
+        "tranhoangtan2983@gmail.com"
+    ],
+    "subject": "Fluent SMTP: Email th\u1eed nghi\u1ec7m - Tr\u00e0 H\u1ef7 Ph\u00fac - HTML Version",
+    "headers": [],
+    "attachments": []
+}
