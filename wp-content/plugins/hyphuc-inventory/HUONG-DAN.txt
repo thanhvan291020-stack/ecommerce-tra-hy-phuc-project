@@ -1,0 +1,20 @@
+KHO HỶ PHÚC 2.4.5 • BẢN KIỂM THỬ LOCALHOST
+
+1. Bật Apache và MySQL. Kiểm tra địa chỉ WordPress là localhost, wp-config.php trỏ đến cơ sở dữ liệu riêng trên máy. Không dùng website thật để thử đơn.
+2. Sao chép thư mục wp-content/plugins/hyphuc-inventory hiện tại ra ngoài htdocs. Trong phpMyAdmin chọn đúng cơ sở dữ liệu local, chọn Xuất → SQL rồi lưu bản sao.
+3. Đăng nhập quản trị trên localhost. Vào Plugin → Cài plugin mới → Tải plugin lên, chọn ZIP nguyên bản, cài và chọn thay thế phiên bản hiện tại. Không bấm Xóa plugin. Nếu cần, kích hoạt WooCommerce và Hy Phuc Inventory.
+4. Mở Kho Hỷ Phúc. Đối chiếu số lô, nguyên liệu và công thức với trước khi nâng cấp. Nếu kho trống ngoài dự kiến, kiểm tra cơ sở dữ liệu trước khi nhập thêm. Giao diện đọc dữ liệu thực trên máy, không tự nạp dữ liệu demo.
+5. Mở đúng thư mục plugin trong VS Code. Giao diện ở assets/panel.html và assets/panel.js. Dữ liệu ở includes/admin.php. Các biểu mẫu 1.9.0 mở trong cửa sổ con. Sau khi nhập Excel hoặc nhiều lô, bấm Đóng và cập nhật kho. Dùng Làm mới kho để xem thay đổi của người khác.
+6. Thử các nút Ngày, Tháng, Năm, Quý. Mỗi lượt là một dòng nhập hoặc xuất nguyên liệu, không phải một đơn hàng. Hoàn và điều chỉnh được ghi riêng trong lịch sử. Kho dùng được loại trừ lô hết hạn và phần giữ chỗ. Báo cáo tồn vật lý tính cả số lượng còn trong lô hết hạn chưa hủy.
+7. Thử thêm nguyên liệu, nhập lô, xem mã lô, sửa hạn, tìm theo nhóm và xóa lô thử chưa có giao dịch liên quan. Chọn g khi cần quy đổi hạt hoặc miếng. Nhập kg hoặc l theo cùng đơn vị với định lượng. Không tự đổi kg sang g. Ảnh lấy theo sản phẩm WooCommerce, thiếu ảnh sẽ dùng ảnh thay thế.
+8. Với món có công thức cơ sở S, M nhân 1,25 và L nhân 1,5, phần đếm làm tròn lên. Ba size dùng chung kho. Kiểm tra món còn 9 ly, 10 ly và hết hàng. Mở cửa sổ riêng tư để kiểm tra giao diện khách và topping. Thử trên bản local đã tắt gửi thư, thanh toán và dịch vụ giao hàng thật.
+9. Đề xuất nhập theo lượng xuất trung bình trong kỳ được chọn. Mục tiêu 3 ngày, riêng mã TK là 14 ngày, làm tròn theo bao bì. Chưa có lịch sử xuất thì chưa thể dự báo. Đề xuất không tự tạo lô.
+10. Khôi phục nếu cần: tắt plugin, chuyển thư mục 2.4.5 ra ngoài htdocs, chép lại thư mục sao lưu đúng tên rồi kích hoạt. Nếu không vào được trang quản trị, dừng Apache trước khi chuyển thư mục. Việc thay mã không hoàn tác giao dịch đã lưu. Chỉ phục hồi SQL khi cần và sau khi sao lưu các thay đổi mới.
+
+Đã kiểm tra cú pháp PHP 8.3, JavaScript và giao diện giả lập. Cần thử lưu dữ liệu và các luồng WooCommerce trong XAMPP của nhóm.
+
+2.4.5 – Logo lấy từ cấu hình Flatsome hoặc WordPress. Nếu chỉ thấy chữ Trà Hỷ Phúc, kiểm tra tệp logo trong Thư viện ảnh trên localhost. Màu dự phòng nâu và kem.
+2.4.5 – Nhập kho từng nguyên liệu: chọn bao bì, nhập lượng một bao bì theo đơn vị kho rồi nhập số bao bì. Ví dụ 1 túi × 100 g = 100 g. Các thay đổi chỉ áp dụng cho lần nhập này.
+
+2.4.5 • Lô hàng
+Ở Nguyên liệu, bấm số lô để đối chiếu lần nhập, hạn và tồn lô với tổng dùng được. Xem Lịch sử theo mã lô nếu thiếu lần nhập. Không nhập lại khi chưa đối chiếu. Thứ tự mới/cũ dựa vào ID tạo. Bộ lọc hạn dùng lưu theo trình duyệt, mặc định 14 ngày. Lịch sử hiển thị 25 giao dịch mỗi trang, CSV lịch sử xuất trang đang xem. Thanh tiêu hao so sánh tổng xuất cùng đơn vị trên thang 5 phần.

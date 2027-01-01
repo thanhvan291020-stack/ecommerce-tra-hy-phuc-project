@@ -1,0 +1,23 @@
+body .button.hpi-sold:disabled {display:inline-block;background:#454545!important;color:#fff!important;opacity:1!important;cursor:not-allowed;box-shadow:none;margin:6px 0;border:none}
+.hpi-sold-product .box-image img {filter:grayscale(65%);opacity:.58}
+.hpi-sold-product .box-image .add-to-cart-button,
+.hpi-sold-product .box-image .quick-view,
+.hpi-sold-product .box-image .out-of-stock-label,
+.hpi-sold-product .box-text .add_to_cart_button,
+.hpi-sold-product .summary form.cart,
+.hpi-sold-product .summary .hpi-unavailable {display:none!important}
+.products .product:has(.hpi-count + .hpi-sold) .hpi-sold:not(.hpi-count + .hpi-sold) {display:none!important}
+.hpi-count:empty{display:none}
+.hpi-count:not(:empty){display:block;margin:12px 0 16px;container-type:inline-size;letter-spacing:normal;text-transform:none}
+.hpi-count .hpi-line{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:9px;margin:5px 0}
+.hpi-line .hp-pill{display:flex;justify-content:center;align-items:center;text-align:center;gap:7px;min-height:56px;padding:10px 7px;border-radius:13px;background:#eaf6ec;color:#186542;border:1px solid #c8e3ce;font-size:16px;font-size:clamp(14px,3.92cqw,18px);font-weight:700;line-height:1.28;text-wrap:balance}
+.hpi-line .hp-pill:first-child{background:#17533e;color:#fff;border-color:#17533e}
+.hpi-line .hp-warn{color:#815100;background:#fff1bf;border-color:#efd287}
+.hpi-line .hp-error{background:#ffefea;color:#952b22;border-color:#efc8bf}
+.hpi-line .hp-error:first-child{background:#902c28;color:white;border-color:#902c28}
+.hp-mark{display:inline-grid;place-items:center;flex:none;width:19px;height:19px;border:1.5px solid currentColor;border-radius:50%;font:700 14px/1 Arial}
+@container(max-width:365px){.hp-mark{display:none}.hpi-line .hp-pill{padding:8px 4px}}
+body form.cart button[data-hpi-lock],body .button.hpi-sold:disabled{opacity:1!important;background:#747474!important;border-color:#747474!important;color:white!important;cursor:not-allowed!important;box-shadow:none!important;filter:none!important}
+.hp-note{clear:both;flex-basis:100%;margin:8px 0;color:#8a3429;font-size:14px}
+.hpi-top-out{opacity:.62!important;filter:grayscale(1);cursor:not-allowed!important}
+.hpi-top-out span{text-decoration:line-through}
